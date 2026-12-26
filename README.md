@@ -67,18 +67,31 @@ Git · GitHub · Postman · Jest · Supertest
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=devshivamk&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=devshivamk\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=devshivamk&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=devshivamk\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=devshivamk&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devshivamk&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=devshivamk&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=devshivamk\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=devshivamk&theme=tokyonight&hide_border=true" width="70%" />
+</p>
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/shivam-kale-790618342/](https://www.linkedin.com/in/shivam-kale-790618342/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/devshivamk](https://github.com/devshivamk)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/shivam-kale-790618342/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
 
-📧 Email: YOUR_PUBLIC_EMAIL
+  <a href="https://github.com/devshivamk">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
+<p align="center">
+  📧 Email: YOUR_PUBLIC_EMAIL
+</p>
 ---
 
 \<p align="center">   \<i>"Building projects, learning continuously, and turning ideas into reality."\</i> \</p>
