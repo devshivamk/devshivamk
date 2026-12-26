@@ -137,7 +137,7 @@ A parking management and booking application.
 </p>
 
 <p align="center">
-  📧 Email: YOUR_PUBLIC_EMAIL
+  📧 Email: shivamrkale1619@gmail.com
 </p>
 
 ---
