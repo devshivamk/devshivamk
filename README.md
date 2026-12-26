@@ -69,15 +69,18 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  
+  <img
+    src="https://komarev.com/ghpvc/?username=devshivamk&label=PROFILE%20VIEWS&color=70a5fd&style=for-the-badge"
+    alt="devshivamk profile views"
+  />
+</p>
+
+<p align="center">
   <img
     src="https://github-readme-streak-stats.herokuapp.com/?user=devshivamk&theme=tokyonight&hide_border=true"
     height="165"
   />
 </p>
-
-
-
 ---
 
 ## 🐍 Contribution Activity
