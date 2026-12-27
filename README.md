@@ -14,16 +14,19 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shivam-kale-790618342/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/devshivamk">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/shivam1619/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
   <a href="https://x.com/kale_shivam13">
-    <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x" />
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <a href="mailto:shivamrkale1619@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -65,21 +68,21 @@
 - Practicing Data Structures and Algorithms.
 
 ---
-
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=devshivamk&label=PROFILE%20VIEWS&color=70a5fd&style=for-the-badge"
-    alt="devshivamk profile views"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=devshivamk&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devshivamk&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=devshivamk&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=devshivamk&theme=tokyonight&hide_border=true"
-    height="165"
-  />
+  <img src="https://komarev.com/ghpvc/?username=devshivamk&label=PROFILE%20VIEWS&color=70a5fd&style=for-the-badge" />
 </p>
 ---
 
